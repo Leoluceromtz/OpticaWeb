@@ -1,0 +1,5 @@
+com\opticaweb\modelo\Cliente.class
+com\opticaweb\modelo\Producto.class
+com\opticaweb\modelo\Venta.class
+com\opticaweb\datos\BaseDatos.class
+com\opticaweb\servlet\ClienteServlet.class
