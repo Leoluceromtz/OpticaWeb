@@ -32,6 +32,18 @@
         <url-pattern>/VentaServlet</url-pattern>
     </servlet-mapping>
     
+    <servlet>
+    <servlet-name>PruebaConexionServlet</servlet-name>
+    <servlet-class>
+        com.opticaweb.servlet.PruebaConexionServlet
+    </servlet-class>
+</servlet>
+
+    <servlet-mapping>
+        <servlet-name>PruebaConexionServlet</servlet-name>
+        <url-pattern>/prueba-conexion</url-pattern>
+    </servlet-mapping>
+    
     
 
 </web-app>
