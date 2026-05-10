@@ -1,7 +1,0 @@
-com\opticaweb\modelo\Cliente.class
-com\opticaweb\modelo\Producto.class
-com\opticaweb\modelo\Venta.class
-com\opticaweb\datos\PruebaDB.class
-com\opticaweb\datos\BaseDatos.class
-com\opticaweb\datos\ConexionDB.class
-com\opticaweb\servlet\ClienteServlet.class
